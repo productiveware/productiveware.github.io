@@ -602,13 +602,13 @@ window.APP_CONTENT = {
           heading: 'アプリについて',
           body: [
             'iPhone を持ち手にして、手首でくるくる回すマニ車（転経器）です。',
-            '筒は画面を指ではじいても回りません。本物のマニ車と同じように、手首の動きで重りが振られ、その重りに引かれて筒が回ります。ゆっくり大きく回し始めて、だんだん速くすると、重りが手の動きに乗って回り続けます。',
+            '本物のマニ車と同じように、手首の動きで重りが振られ、その重りに引かれて筒が回ります。ゆっくり大きく回し始めて、だんだん速くすると、重りが手の動きに乗って回り続けます。',
           ],
           features: [
             '重りと鎖を物理計算で動かし、手首の動きと連動',
             '速く回すほど力強くなる振動',
             '真言の文字ごとの刻みと、1周ごとの鈴の音',
-            '時計回りだけを数える、今日の回数と累計',
+            '今日の回数と累計を記録',
             '日本語・英語に対応',
           ],
         },
@@ -617,8 +617,7 @@ window.APP_CONTENT = {
           intro: ['不具合のご報告・ご要望は、以下のフォームよりお送りください。'],
           cta: { label: 'お問い合わせフォームを開く', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor' },
           faqs: [
-            { q: '筒が回りません', a: '画面を指ではじいても回りません。iPhone を縦に持ち、手首で小さな円を描くように回してください。ゆっくり大きく回し始めて、だんだん速くすると、重りが動きに乗って筒が回り始めます。' },
-            { q: '反時計回りは数えられますか？', a: '伝統にならい、時計回り（上から見て）の回転だけを数えます。反時計回りに回した分は、次の時計回りから差し引かれます。' },
+            { q: '筒が回りません', a: 'iPhone を縦に持ち、手首で小さな円を描くように回してください。ゆっくり大きく回し始めて、だんだん速くすると、重りが動きに乗って筒が回り始めます。' },
             { q: '振動や音を止めたい', a: '画面右上の設定ボタンから、振動と音をそれぞれオン・オフできます。消音スイッチをオンにすると音は鳴らず、振動だけになります。' },
             { q: '回数のデータはどこに保存されますか？', a: '今日の回数と累計は、お使いの iPhone の中にだけ保存されます。アプリを削除すると消えます。' },
           ],
@@ -669,13 +668,13 @@ window.APP_CONTENT = {
           heading: 'About',
           body: [
             'A Tibetan prayer wheel you spin with your wrist, using your iPhone as the handle.',
-            "You can't flick the wheel with a finger. Just like a real mani wheel, a small circle of your wrist swings the weight, and the weight pulls the wheel around. Start with slow, wide circles, then speed up, and the weight catches your rhythm and keeps the wheel turning.",
+            "Just like a real mani wheel, a small circle of your wrist swings the weight, and the weight pulls the wheel around. Start with slow, wide circles, then speed up, and the weight catches your rhythm and keeps the wheel turning.",
           ],
           features: [
             'Weight and chain driven by physics, following your hand',
             'Vibration that grows stronger as you spin faster',
             'A tick for each mantra syllable and a bell on every turn',
-            "Today's turns and your all-time total (clockwise only)",
+            "Today's turns and your all-time total",
             'Japanese and English',
           ],
         },
@@ -684,8 +683,7 @@ window.APP_CONTENT = {
           intro: ['Please send bug reports and requests through the contact form below.'],
           cta: { label: 'Open Contact Form', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor' },
           faqs: [
-            { q: "The wheel won't turn", a: "Flicking the screen won't turn it. Hold your iPhone upright and move your wrist in small circles. Start slow and wide, then speed up, and the weight will catch your rhythm and start the wheel." },
-            { q: 'Are counter-clockwise turns counted?', a: 'As tradition has it, only clockwise turns (seen from above) are counted. Counter-clockwise turns are subtracted from the next clockwise ones.' },
+            { q: "The wheel won't turn", a: "Hold your iPhone upright and move your wrist in small circles. Start slow and wide, then speed up, and the weight will catch your rhythm and start the wheel." },
             { q: 'How do I turn off vibration or sound?', a: 'Use the settings button at the top right to switch vibration and sound on or off. With the ring/silent switch on silent, there is no sound, only vibration.' },
             { q: 'Where is my count stored?', a: "Today's turns and your total are stored only on your iPhone. They are removed if you delete the app." },
           ],
