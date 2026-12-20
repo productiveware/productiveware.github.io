@@ -583,6 +583,154 @@ window.APP_CONTENT = {
       },
     },
   },
+
+  // ─────────────────────────────────────────────────────────────────
+  // マニ車 / Mani Wheel (JP/EN). Written for this site (no older source page).
+  // ─────────────────────────────────────────────────────────────────
+  'mani-wheel': {
+    titleJa: 'マニ車',
+    titleEn: 'Mani Wheel',
+    appStoreId: '6849712986',
+    appStoreUrl: 'https://apps.apple.com/us/app/id6849712986',
+    accent: '#b8862b',
+    langs: ['ja', 'en'],
+    defaultLang: 'ja',
+    i18n: {
+      ja: {
+        tagline: '手首でくるくる回す転経器。重りと振動が心地いい気分転換',
+        about: {
+          heading: 'アプリについて',
+          body: [
+            'iPhone を持ち手にして、手首でくるくる回すマニ車（転経器）です。',
+            '筒は画面を指ではじいても回りません。本物のマニ車と同じように、手首の動きで重りが振られ、その重りに引かれて筒が回ります。ゆっくり大きく回し始めて、だんだん速くすると、重りが手の動きに乗って回り続けます。',
+          ],
+          features: [
+            '重りと鎖を物理計算で動かし、手首の動きと連動',
+            '速く回すほど力強くなる振動',
+            '真言の文字ごとの刻みと、1周ごとの鈴の音',
+            '時計回りだけを数える、今日の回数と累計',
+            '日本語・英語に対応',
+          ],
+        },
+        support: {
+          heading: 'サポート',
+          intro: ['不具合のご報告・ご要望は、以下のフォームよりお送りください。'],
+          cta: { label: 'お問い合わせフォームを開く', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor' },
+          faqs: [
+            { q: '筒が回りません', a: '画面を指ではじいても回りません。iPhone を縦に持ち、手首で小さな円を描くように回してください。ゆっくり大きく回し始めて、だんだん速くすると、重りが動きに乗って筒が回り始めます。' },
+            { q: '反時計回りは数えられますか？', a: '伝統にならい、時計回り（上から見て）の回転だけを数えます。反時計回りに回した分は、次の時計回りから差し引かれます。' },
+            { q: '振動や音を止めたい', a: '画面右上の設定ボタンから、振動と音をそれぞれオン・オフできます。消音スイッチをオンにすると音は鳴らず、振動だけになります。' },
+            { q: '回数のデータはどこに保存されますか？', a: '今日の回数と累計は、お使いの iPhone の中にだけ保存されます。アプリを削除すると消えます。' },
+          ],
+          version: { label: 'バージョン', value: '1.0', updated: '2026-12-20', platforms: 'iOS (iPhone)' },
+        },
+        privacy: {
+          heading: 'プライバシーポリシー',
+          effective: '制定日：2026年12月20日',
+          sections: [
+            { n: '01', title: '収集する情報', body: ['本アプリ「マニ車」は、個人を特定できる情報を含め、いかなるデータも収集・送信しません。アカウント登録もありません。']},
+            { n: '02', title: 'モーションセンサー', body: ['筒を回すために iPhone のモーションセンサー（加速度・ジャイロ）の値を使います。値は端末の中で計算に使うだけで、外部へは送信しません。']},
+            { n: '03', title: '端末内に保存するデータ', body: ['以下のデータはお使いの端末内にのみ保存され、外部へは送信されません。'], list: [
+              '今日の回転数と累計の回転数',
+              '開発用画面で保存したモーションの記録（保存した場合のみ）',
+            ]},
+            { n: '04', title: '広告・解析・第三者サービス', body: ['本アプリは広告を表示せず、利用状況の解析ツールや第三者の SDK も使用していません。インターネット接続なしで動作します。']},
+            { n: '05', title: 'お問い合わせ', body: [{ html: 'プライバシーポリシーに関するご質問は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor">お問い合わせフォーム</a>よりお問い合わせください。' }]},
+            { n: '06', title: '改定', body: ['本ポリシーは必要に応じて改定することがあります。重要な変更がある場合は、このページにて告知します。']},
+          ],
+        },
+        terms: {
+          heading: '利用規約',
+          effective: '制定日：2026年12月20日',
+          sections: [
+            { n: '01', title: '同意', body: ['本アプリ「マニ車」をご利用になることで、本利用規約に同意したものとみなします。']},
+            { n: '02', title: '利用上の注意', body: ['本アプリは iPhone を手に持って回して使います。周囲の人や物にぶつけたり、端末を落としたりしないよう、ストラップの使用や周囲の安全確認をお願いします。']},
+            { n: '03', title: '内容について', body: ['本アプリは気分転換を目的としたものです。宗教的な効果を保証するものではありません。']},
+            { n: '04', title: '禁止事項', body: ['ユーザーは以下の行為を行ってはなりません。'], list: [
+              '本アプリのリバースエンジニアリング・逆コンパイル・改ざん',
+              '本アプリを用いた商業目的での再配布',
+              'その他、法令または公序良俗に反する行為',
+            ]},
+            { n: '05', title: '免責事項', body: [
+              '本アプリの利用によって生じた損害（端末の落下・破損を含む）について、開発者は一切の責任を負いません。',
+              '本アプリは予告なく機能の変更・停止・終了を行う場合があります。',
+            ]},
+            { n: '06', title: '知的財産権', body: ['本アプリに関する知的財産権はすべて開発者に帰属します。']},
+            { n: '07', title: '規約の変更', body: ['本規約は必要に応じて改定することがあります。改定後の規約はこのページにて公開します。']},
+            { n: '08', title: '準拠法・管轄', body: ['本規約は日本法に準拠し、日本の裁判所を専属管轄裁判所とします。']},
+            { n: '09', title: 'お問い合わせ', body: [{ html: '本規約に関するご質問は、<a href="https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor">お問い合わせフォーム</a>よりお問い合わせください。' }]},
+          ],
+        },
+      },
+
+      en: {
+        tagline: 'A prayer wheel you spin with your wrist. A satisfying spin to unwind.',
+        about: {
+          heading: 'About',
+          body: [
+            'A Tibetan prayer wheel you spin with your wrist, using your iPhone as the handle.',
+            "You can't flick the wheel with a finger. Just like a real mani wheel, a small circle of your wrist swings the weight, and the weight pulls the wheel around. Start with slow, wide circles, then speed up, and the weight catches your rhythm and keeps the wheel turning.",
+          ],
+          features: [
+            'Weight and chain driven by physics, following your hand',
+            'Vibration that grows stronger as you spin faster',
+            'A tick for each mantra syllable and a bell on every turn',
+            "Today's turns and your all-time total (clockwise only)",
+            'Japanese and English',
+          ],
+        },
+        support: {
+          heading: 'Support',
+          intro: ['Please send bug reports and requests through the contact form below.'],
+          cta: { label: 'Open Contact Form', url: 'https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor' },
+          faqs: [
+            { q: "The wheel won't turn", a: "Flicking the screen won't turn it. Hold your iPhone upright and move your wrist in small circles. Start slow and wide, then speed up, and the weight will catch your rhythm and start the wheel." },
+            { q: 'Are counter-clockwise turns counted?', a: 'As tradition has it, only clockwise turns (seen from above) are counted. Counter-clockwise turns are subtracted from the next clockwise ones.' },
+            { q: 'How do I turn off vibration or sound?', a: 'Use the settings button at the top right to switch vibration and sound on or off. With the ring/silent switch on silent, there is no sound, only vibration.' },
+            { q: 'Where is my count stored?', a: "Today's turns and your total are stored only on your iPhone. They are removed if you delete the app." },
+          ],
+          version: { label: 'Version', value: '1.0', updated: '2026-12-20', platforms: 'iOS (iPhone)' },
+        },
+        privacy: {
+          heading: 'Privacy Policy',
+          effective: 'Effective: December 20, 2026',
+          sections: [
+            { n: '01', title: 'Information We Collect', body: ['Mani Wheel ("the App") does not collect or transmit any data, including personally identifiable information. There is no account sign-up.']},
+            { n: '02', title: 'Motion Sensors', body: ["The App uses your iPhone's motion sensors (accelerometer and gyroscope) to turn the wheel. These readings are used for calculations on your device only and are never transmitted."]},
+            { n: '03', title: 'Data Stored on Your Device', body: ['The following data is stored only on your device and is never sent elsewhere:'], list: [
+              "Today's turn count and your all-time total",
+              'Motion recordings saved from the development screen (only if you save one)',
+            ]},
+            { n: '04', title: 'Ads, Analytics and Third Parties', body: ['The App shows no ads and uses no analytics tools or third-party SDKs. It works without an internet connection.']},
+            { n: '05', title: 'Contact', body: [{ html: 'If you have questions about this Privacy Policy, please contact us through the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor">contact form</a>.' }]},
+            { n: '06', title: 'Changes', body: ['We may update this policy as needed. Significant changes will be announced on this page.']},
+          ],
+        },
+        terms: {
+          heading: 'Terms of Use',
+          effective: 'Effective: December 20, 2026',
+          sections: [
+            { n: '01', title: 'Agreement', body: ['By using Mani Wheel ("the App"), you agree to these Terms of Use.']},
+            { n: '02', title: 'Safe Use', body: ['You spin the App by holding your iPhone in your hand. Please use a strap and make sure there are no people or objects nearby, so that you do not hit anything or drop your device.']},
+            { n: '03', title: 'About the Content', body: ['The App is intended as a relaxing break. It makes no claim of any religious effect.']},
+            { n: '04', title: 'Prohibited Conduct', body: ['You must not:'], list: [
+              'Reverse engineer, decompile, or modify the App',
+              'Redistribute the App for commercial purposes',
+              'Use the App in any way that violates laws or public order',
+            ]},
+            { n: '05', title: 'Disclaimer', body: [
+              'The developer is not liable for any damage arising from the use of the App, including dropping or damaging your device.',
+              'Features of the App may be changed, suspended, or discontinued without notice.',
+            ]},
+            { n: '06', title: 'Intellectual Property', body: ['All intellectual property rights in the App belong to the developer.']},
+            { n: '07', title: 'Changes to These Terms', body: ['We may update these Terms as needed. Updated Terms will be published on this page.']},
+            { n: '08', title: 'Governing Law', body: ['These Terms are governed by the laws of Japan, and the courts of Japan have exclusive jurisdiction.']},
+            { n: '09', title: 'Contact', body: [{ html: 'If you have questions about these Terms, please contact us through the <a href="https://docs.google.com/forms/d/e/1FAIpQLSeXhbqm04ucZ3OwShbzQhUqhq5zigawd0mQgMM19wGcLkPvVw/viewform?usp=publish-editor">contact form</a>.' }]},
+          ],
+        },
+      },
+    },
+  },
 };
 
 window.UI_STRINGS = {
