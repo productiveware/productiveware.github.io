@@ -34,6 +34,22 @@ const APPS = [
     metaJa: 'iOS · 無料 · ヘルスケア',
     metaEn: 'iOS · Free · Health',
   },
+  {
+    id: 'mani-wheel',
+    titleJa: 'マニ車',
+    titleEn: 'Mani Wheel',
+    taglineJa: '手首でくるくる回す転経器。重りと振動が心地いい気分転換。',
+    taglineEn: 'A prayer wheel you spin with your wrist. A satisfying spin to unwind.',
+    appStoreId: '6849712986',
+    url: 'apps/mani.html',
+    appStoreUrl: 'https://apps.apple.com/us/app/id6849712986',
+    accent: '#b8862b',
+    accentSoft: '#f6ecd6',
+    Icon: window.ManiIcon,
+    Screenshot: window.ManiScreenshot,
+    metaJa: 'iOS · 無料 · ライフスタイル',
+    metaEn: 'iOS · Free · Lifestyle',
+  },
 ];
 
 const BIO = {
@@ -82,6 +98,7 @@ const MonoPreset = ({ t }) => {
           <a href="#apps" style={{ textDecoration: 'none' }}>Apps</a>
           <a href="apps/katachi.html" style={{ textDecoration: 'none' }}>都道府クイズ</a>
           <a href="apps/gout.html" style={{ textDecoration: 'none' }}>Gout Tracker</a>
+          <a href="apps/mani.html" style={{ textDecoration: 'none' }}>マニ車</a>
         </div>
       </nav>
 
@@ -261,6 +278,7 @@ const PaperPreset = ({ t }) => {
           <a href="#apps" style={{ textDecoration: 'none' }}>Apps</a>
           <a href="apps/katachi.html" style={{ textDecoration: 'none' }}>Prefecture</a>
           <a href="apps/gout.html" style={{ textDecoration: 'none' }}>Gout</a>
+          <a href="apps/mani.html" style={{ textDecoration: 'none' }}>Mani</a>
         </div>
       </nav>
 
@@ -435,6 +453,7 @@ const StudioPreset = ({ t }) => {
             <a href="#apps" style={{ textDecoration: 'none', color: 'inherit' }}>[APPS]</a>
             <a href="apps/katachi.html" style={{ textDecoration: 'none', color: 'inherit' }}>[PREFECTURE]</a>
             <a href="apps/gout.html" style={{ textDecoration: 'none', color: 'inherit' }}>[GOUT]</a>
+            <a href="apps/mani.html" style={{ textDecoration: 'none', color: 'inherit' }}>[MANI]</a>
           </span>
           <span>TOKYO · JST</span>
         </div>
@@ -612,6 +631,9 @@ const FooterRow = ({ d, mode, palette, fontSans, muted, line }) => {
         </a>
         <a href="apps/gout.html" style={{ textDecoration: 'none', color: 'inherit' }}>
           {mode === 'studio' ? '[GOUT TRACKER]' : 'Gout Tracker'}
+        </a>
+        <a href="apps/mani.html" style={{ textDecoration: 'none', color: 'inherit' }}>
+          {mode === 'studio' ? '[MANI WHEEL]' : 'マニ車'}
         </a>
       </div>
     </footer>
