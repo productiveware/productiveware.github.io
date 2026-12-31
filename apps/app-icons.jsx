@@ -186,10 +186,66 @@ const GoutScreenshot = ({ width = 180, accent = '#3a7bd5' }) => (
   </PhoneScreenshot>
 );
 
+const ManiIcon = ({ size = 120, radius = 0.2237, src = 'assets/mani-icon.png' }) => (
+  <div
+    style={{
+      width: size,
+      height: size,
+      borderRadius: size * radius,
+      overflow: 'hidden',
+      boxShadow: '0 0 0 1px rgba(0,0,0,0.06)',
+      display: 'inline-block',
+      verticalAlign: 'top',
+    }}
+  >
+    <img
+      src={src}
+      alt="Mani Wheel icon"
+      style={{ display: 'block', width: '100%', height: '100%', objectFit: 'cover' }}
+    />
+  </div>
+);
+
+const ManiScreenshot = ({ width = 180, accent = '#b8862b' }) => (
+  <PhoneScreenshot width={width} accent={accent} tone="dark">
+    <div style={{ flex: 1, padding: `${width * 0.05}px ${width * 0.06}px`, display: 'flex', flexDirection: 'column', gap: width * 0.04,
+      background: 'linear-gradient(#2a170f, #0a0504)' }}>
+      <div style={{ display: 'flex', gap: width * 0.08, fontFamily: '"Noto Sans JP", sans-serif' }}>
+        {[['今日', '108'], ['累計', '1,080']].map(([k, v]) => (
+          <div key={k}>
+            <div style={{ fontSize: width * 0.04, opacity: 0.55 }}>{k}</div>
+            <div style={{ fontSize: width * 0.075, fontWeight: 600 }}>{v}</div>
+          </div>
+        ))}
+      </div>
+      <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+        <svg width={width * 0.7} height={width * 0.9} viewBox="0 0 100 130">
+          <defs>
+            <linearGradient id="maniBody" x1="0" x2="1">
+              <stop offset="0" stopColor="#6b4a16" />
+              <stop offset="0.45" stopColor="#e8c46a" />
+              <stop offset="1" stopColor="#5a3c10" />
+            </linearGradient>
+          </defs>
+          <rect x="48" y="4" width="4" height="22" fill="#8a6a3a" />
+          <rect x="26" y="26" width="48" height="58" rx="4" fill="url(#maniBody)" />
+          <rect x="26" y="44" width="48" height="20" fill="rgba(0,0,0,0.25)" />
+          <text x="50" y="58" textAnchor="middle" fontSize="9" fill="#f3d98c" fontFamily="serif">ༀ མ ཎི པ</text>
+          <path d="M 74 40 Q 86 46 88 58" stroke="#c9a24a" strokeWidth="1.2" fill="none" strokeDasharray="2 1.5" />
+          <circle cx="88" cy="61" r="4" fill="#d9b25a" />
+          <rect x="47" y="84" width="6" height="40" rx="2" fill="#5a3a1c" />
+        </svg>
+      </div>
+    </div>
+  </PhoneScreenshot>
+);
+
 Object.assign(window, {
   PrefectureIcon,
   GoutIcon,
+  ManiIcon,
   PhoneScreenshot,
   PrefectureScreenshot,
   GoutScreenshot,
+  ManiScreenshot,
 });

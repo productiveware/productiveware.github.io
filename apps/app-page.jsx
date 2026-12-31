@@ -9,6 +9,7 @@ const { useState, useMemo, useEffect } = React;
 const ICONS = {
   'katachi-quiz': window.PrefectureIcon,
   'gout-tracker':  window.GoutIcon,
+  'mani-wheel':    window.ManiIcon,
 };
 
 const ACCENT = '#3aaaff';
