@@ -38,8 +38,8 @@ const APPS = [
     id: 'mani-wheel',
     titleJa: 'マニ車',
     titleEn: 'Mani Wheel',
-    taglineJa: '手首でくるくる回す転経器。重りと振動が心地いい気分転換。',
-    taglineEn: 'A prayer wheel you spin with your wrist. A satisfying spin to unwind.',
+    taglineJa: '手首でくるくる回す転経器。ヒマラヤの背景と、デザインパックで選べる5種類のマニ車。',
+    taglineEn: 'A prayer wheel you spin with your wrist. Himalayan backdrops, and five more wheels in the Design Pack.',
     appStoreId: '6849712986',
     url: 'apps/mani.html',
     appStoreUrl: 'https://apps.apple.com/us/app/id6849712986',
@@ -47,8 +47,8 @@ const APPS = [
     accentSoft: '#f6ecd6',
     Icon: window.ManiIcon,
     Screenshot: window.ManiScreenshot,
-    metaJa: 'iOS · 無料 · ライフスタイル',
-    metaEn: 'iOS · Free · Lifestyle',
+    metaJa: 'iOS · 無料（App内課金あり） · ライフスタイル',
+    metaEn: 'iOS · Free · In-App Purchase · Lifestyle',
   },
 ];
 

@@ -209,16 +209,22 @@ const ManiIcon = ({ size = 120, radius = 0.2237, src = 'assets/mani-icon.png' })
 const ManiScreenshot = ({ width = 180, accent = '#b8862b' }) => (
   <PhoneScreenshot width={width} accent={accent} tone="dark">
     <div style={{ flex: 1, padding: `${width * 0.05}px ${width * 0.06}px`, display: 'flex', flexDirection: 'column', gap: width * 0.04,
-      background: 'linear-gradient(#2a170f, #0a0504)' }}>
-      <div style={{ display: 'flex', gap: width * 0.08, fontFamily: '"Noto Sans JP", sans-serif' }}>
-        {[['今日', '108'], ['累計', '1,080']].map(([k, v]) => (
+      position: 'relative', overflow: 'hidden',
+      background: 'linear-gradient(#2b3a55 0%, #6a5a6e 45%, #2a170f 75%, #0a0504 100%)' }}>
+      <svg width="100%" height="45%" viewBox="0 0 100 45" preserveAspectRatio="none"
+        style={{ position: 'absolute', left: 0, top: '22%', opacity: 0.45 }}>
+        <path d="M0 45 L0 30 L14 14 L22 22 L36 4 L50 24 L62 12 L76 26 L88 16 L100 28 L100 45 Z" fill="#1c1a24" />
+        <path d="M30 10 L36 4 L42 11 L38 9 L36 12 L33 9 Z" fill="#e8e4ef" opacity="0.7" />
+      </svg>
+      <div style={{ position: 'relative', display: 'flex', gap: width * 0.06, fontFamily: '"Noto Sans JP", sans-serif' }}>
+        {[['今日', '108'], ['今週', '756'], ['累計', '12,960']].map(([k, v]) => (
           <div key={k}>
             <div style={{ fontSize: width * 0.04, opacity: 0.55 }}>{k}</div>
             <div style={{ fontSize: width * 0.075, fontWeight: 600 }}>{v}</div>
           </div>
         ))}
       </div>
-      <div style={{ flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
+      <div style={{ position: 'relative', flex: 1, display: 'flex', alignItems: 'center', justifyContent: 'center' }}>
         <svg width={width * 0.7} height={width * 0.9} viewBox="0 0 100 130">
           <defs>
             <linearGradient id="maniBody" x1="0" x2="1">
